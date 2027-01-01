@@ -21,6 +21,19 @@ node serve.mjs          # then open http://localhost:5173
 `npm start` does the same thing. Any other static server works too
 (`python -m http.server`, `npx serve`, …).
 
+**Live:** <https://baturhanpro.github.io/pondside-garden/> (GitHub Pages, free —
+a public repo on the free plan).
+
+### Publishing
+
+```bash
+node stage.mjs           # copy only what the site needs into dist/
+node publish-pages.mjs   # push dist/ to the gh-pages branch
+```
+
+The source lives on `main`; Pages serves the `gh-pages` branch. `stage.mjs` keeps
+QA screenshots, the README and the dev server out of the published tree.
+
 ## What is in it
 
 | | |
