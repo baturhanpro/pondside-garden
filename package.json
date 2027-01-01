@@ -1,0 +1,11 @@
+{
+  "name": "pondside-garden",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "An explorable 3D pondside garden with fourteen modelled plant species, a field guide and a cinematic tour.",
+  "scripts": {
+    "start": "node serve.mjs",
+    "serve": "node serve.mjs"
+  }
+}
